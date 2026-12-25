@@ -1,5 +1,4 @@
-11
-1.10
-3e0efd4e18a21e120b40567f5502778fac229f19eda0fa2449993c6c0b1bbdea
-• Update läuft nach einem Tipp durch, auch wenn Android den ersten Versuch abbricht
-• Klappt es nicht, steht der Grund dabei
+12
+1.11
+f579681fce8635d3300530ada317d5765aa82b49a083fb8df4736804f6e56010
+• Test-Update, sonst keine Änderungen
