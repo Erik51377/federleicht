@@ -1,4 +1,4 @@
-21
-1.20
-1db67b7bf307adf42da722c6f43a696a401f23d333060b37af9a79783cd9cc4a
-• Knopf „Seite hinzufügen“ am Ende entfernt, Weiterziehen hängt eine Seite an
+22
+1.21
+3b3b8200ef28da99b1786cbc98f5d3cec9d9178ec6af9ea96d5ee45269392da1
+• Für eine neue Seite muss man weiter ziehen, schnelle Wische zählen nicht mehr
