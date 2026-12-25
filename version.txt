@@ -1,5 +1,5 @@
-23
-1.22
-be07ff6619bf60d7d78d9189a76ccd1406b8a9ca78bcb7b3ce1b066fe2da71c5
-• Blaue Punkte zeigen, was neu ist
-• Übersicht „Was ist neu“ im Menü der Bibliothek
+24
+1.23
+a1dae30cefaed601e91fc2cebb5e7071e659bfb86e8be26d9331ad0153669a02
+• Lasso leuchtet nur noch in Blau
+• „Nach Updates suchen“ entfernt, neue Versionen erscheinen von selbst
