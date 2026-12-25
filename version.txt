@@ -1,4 +1,5 @@
-15
-1.14
-809b3c90a1833d57a1e2c19f1b9c7d865e608afc9bef2c097e41dd8e8f39c16a
-• Test-Update, sonst keine Änderungen
+16
+1.15
+7220ee042b29466e1bc8c4650733adbd0b947a315d4bf7f43fb3e38ad56fb2ed
+• Neue Versionen erscheinen nach höchstens etwa 30 Sekunden von selbst
+• Die Versionsnummer steht jetzt im Menü der Bibliothek
