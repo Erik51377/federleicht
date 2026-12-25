@@ -1,5 +1,4 @@
-20
-1.19
-17eaacb29a771a563216e6feddf9c3f7ad154357a7ab48a5f102695038b1ce68
-• Neuer Farbring für alle Farben
-• Menüs und Fenster neu gestaltet
+21
+1.20
+1db67b7bf307adf42da722c6f43a696a401f23d333060b37af9a79783cd9cc4a
+• Knopf „Seite hinzufügen“ am Ende entfernt, Weiterziehen hängt eine Seite an
