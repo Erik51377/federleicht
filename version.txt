@@ -1,6 +1,4 @@
-8
-1.7
-af37b2fa286ab5a78690aca47847307a454d0d5560eccdc3ce68625d5ce367ce
-• Audio aufnehmen: Mikrofon oben rechts
-• Läuft bei ausgeschaltetem Display weiter
-• Im Lesemodus auf Schrift tippen und die Stelle anhören
+9
+1.8
+89d976a4b4b7e08a73758dda274c9595d7b67d0334eae0fc4325f3b3429e5a49
+• Beim Anhören mit dem Finger auf Schrift tippen: Die Aufnahme springt dorthin, in jedem Werkzeug
