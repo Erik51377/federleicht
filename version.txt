@@ -1,4 +1,5 @@
-10
-1.9
-3c52a2c8c116c6a4bf5519e518b67be71226e014d9ec60a4766e57109961a908
-• Update mit einem Tipp, ohne Zwischenfrage der App
+11
+1.10
+3e0efd4e18a21e120b40567f5502778fac229f19eda0fa2449993c6c0b1bbdea
+• Update läuft nach einem Tipp durch, auch wenn Android den ersten Versuch abbricht
+• Klappt es nicht, steht der Grund dabei
