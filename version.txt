@@ -1,5 +1,6 @@
-7
-1.6
-b7ca3d1e508f42cdd5af4871ee529658d43b6ed876f8ba31d4b68ef7493159ef
-• Suche und Download lassen sich abbrechen
-• Suche dauert höchstens 10 Sekunden
+8
+1.7
+af37b2fa286ab5a78690aca47847307a454d0d5560eccdc3ce68625d5ce367ce
+• Audio aufnehmen: Mikrofon oben rechts
+• Läuft bei ausgeschaltetem Display weiter
+• Im Lesemodus auf Schrift tippen und die Stelle anhören
