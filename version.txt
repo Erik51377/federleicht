@@ -1,4 +1,5 @@
-22
-1.21
-3b3b8200ef28da99b1786cbc98f5d3cec9d9178ec6af9ea96d5ee45269392da1
-• Für eine neue Seite muss man weiter ziehen, schnelle Wische zählen nicht mehr
+23
+1.22
+be07ff6619bf60d7d78d9189a76ccd1406b8a9ca78bcb7b3ce1b066fe2da71c5
+• Blaue Punkte zeigen, was neu ist
+• Übersicht „Was ist neu“ im Menü der Bibliothek
