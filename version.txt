@@ -1,4 +1,4 @@
-18
-1.17
-cd96d28a46fed3b9a84d7a7b8daab1bbba726dadc0ab8d889b9d473c577ab07d
-• Am Ende weiter nach unten ziehen und loslassen: neue Seite
+19
+1.18
+c9f925a20fea8c248cb98a7935b9fa206f8843d79b1d806054592f17c948fd07
+• Knopf oben rechts: aktuelle Seite löschen
