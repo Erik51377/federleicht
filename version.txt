@@ -1,4 +1,5 @@
-19
-1.18
-c9f925a20fea8c248cb98a7935b9fa206f8843d79b1d806054592f17c948fd07
-• Knopf oben rechts: aktuelle Seite löschen
+20
+1.19
+17eaacb29a771a563216e6feddf9c3f7ad154357a7ab48a5f102695038b1ce68
+• Neuer Farbring für alle Farben
+• Menüs und Fenster neu gestaltet
