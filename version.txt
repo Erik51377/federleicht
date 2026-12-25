@@ -1,4 +1,4 @@
-13
-1.12
-7d543f112d11ef54cbbf79f27a3a16d3b0f0d3f55eb098acafa5810206d76ee3
-• Test-Update, sonst keine Änderungen
+14
+1.13
+d9d5afbe34983ef160bc3430ded6f460f5250a897fce2f0b71aca774612aee56
+• Der Update-Knopf erscheint von selbst, ohne Neustart der App
