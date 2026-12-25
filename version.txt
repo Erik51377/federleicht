@@ -1,4 +1,4 @@
-9
-1.8
-89d976a4b4b7e08a73758dda274c9595d7b67d0334eae0fc4325f3b3429e5a49
-• Beim Anhören mit dem Finger auf Schrift tippen: Die Aufnahme springt dorthin, in jedem Werkzeug
+10
+1.9
+3c52a2c8c116c6a4bf5519e518b67be71226e014d9ec60a4766e57109961a908
+• Update mit einem Tipp, ohne Zwischenfrage der App
