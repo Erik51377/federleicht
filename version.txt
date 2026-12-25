@@ -1,5 +1,6 @@
-24
-1.23
-a1dae30cefaed601e91fc2cebb5e7071e659bfb86e8be26d9331ad0153669a02
-• Lasso leuchtet nur noch in Blau
-• „Nach Updates suchen“ entfernt, neue Versionen erscheinen von selbst
+25
+1.24
+19f240561937e175bbe4cecf78a8e8fd3f6cd6f2c7647f4a961961f981d330d3
+• Text schreibst du direkt auf das Blatt: Textwerkzeug wählen und auf die Stelle tippen
+• Text lässt sich mit dem Textwerkzeug einfach herumziehen
+• Schriftgröße und Farbe änderst du direkt am Text
