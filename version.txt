@@ -1,6 +1,4 @@
-25
-1.24
-19f240561937e175bbe4cecf78a8e8fd3f6cd6f2c7647f4a961961f981d330d3
-• Text schreibst du direkt auf das Blatt: Textwerkzeug wählen und auf die Stelle tippen
-• Text lässt sich mit dem Textwerkzeug einfach herumziehen
-• Schriftgröße und Farbe änderst du direkt am Text
+26
+1.25
+57c1aa05d32e143759405df90b46f54226e345c42195356a5d9e56ee0c30fe0b
+• Das Lasso hat ein neues Symbol, das auch wie ein Lasso aussieht
