@@ -1,4 +1,4 @@
-26
-1.25
-57c1aa05d32e143759405df90b46f54226e345c42195356a5d9e56ee0c30fe0b
-• Das Lasso hat ein neues Symbol, das auch wie ein Lasso aussieht
+27
+1.26
+8be1ebf76765f4322c988f3580f694ba5c367dedb40b8ef48917fa51f0a16ead
+• Radierer: Mit „Danach Stift“ wechselt die App nach einmal Radieren von selbst zurück zum Stift
