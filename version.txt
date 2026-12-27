@@ -1,5 +1,4 @@
-28
-1.27
-94732f9f858a5cc77a354fbcd45235924d83ce5a6654c5a6168ed5e491d26033
-• Formen: Auf kariertem Papier rasten gerade Linien und Vierecke auf den Karolinien ein
-• Abschaltbar: Formen-Symbol noch einmal antippen
+29
+1.28
+d8e540da42a8ab382653a3843a2065b795f3d4263a1e8359e5d57ee23d4555b7
+• Oben links auf der Startseite steht jetzt das Federleicht-Logo
