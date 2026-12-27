@@ -1,4 +1,5 @@
-31
-1.30
-45a59b435788953555fdd3e379dd857289dfccd8633079e386ca7de848c22a4f
-• Das gestrichelte Blatt für neue Notizen erscheint nur noch in Ordnern
+32
+1.31
+1532e166d63448f8250f62ea50b5638ff8931dce3eb0ad181d3b020cc598067d
+• Notizbücher sortieren: nach Änderung, Erstelldatum, Name oder Einbandfarbe
+• Dieselbe Sortierung noch einmal antippen dreht die Reihenfolge um
