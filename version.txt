@@ -1,4 +1,4 @@
-30
-1.29
-29deeef97362f4e93064ceaa94254ac37b61f4094fdd0ea1efcdf3b3e535e78f
-• Neue Notizen legst du jetzt direkt im Ordner an: über das gestrichelte Blatt mit dem Plus
+31
+1.30
+45a59b435788953555fdd3e379dd857289dfccd8633079e386ca7de848c22a4f
+• Das gestrichelte Blatt für neue Notizen erscheint nur noch in Ordnern
