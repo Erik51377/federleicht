@@ -1,4 +1,4 @@
-29
-1.28
-d8e540da42a8ab382653a3843a2065b795f3d4263a1e8359e5d57ee23d4555b7
-• Oben links auf der Startseite steht jetzt das Federleicht-Logo
+30
+1.29
+29deeef97362f4e93064ceaa94254ac37b61f4094fdd0ea1efcdf3b3e535e78f
+• Neue Notizen legst du jetzt direkt im Ordner an: über das gestrichelte Blatt mit dem Plus
