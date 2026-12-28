@@ -1,4 +1,4 @@
-33
-1.32
-fdfc8bf16ced6e1432ca45c080f01366a13d8e16e6a63f1b833b25ceeb927895
-• Neues Notizbuch: Eine Vorschau zeigt Farbe, Name und Papier, und beim Anlegen klappt es auf
+34
+1.33
+3c6e450d859010520f25ec455f2286cd1690b92730e08827d53ed6e44984911b
+• Bild einfügen: Deine letzten Bilder erscheinen direkt als Vorschau, antippen genügt
