@@ -1,4 +1,4 @@
-34
-1.33
-3c6e450d859010520f25ec455f2286cd1690b92730e08827d53ed6e44984911b
-• Bild einfügen: Deine letzten Bilder erscheinen direkt als Vorschau, antippen genügt
+35
+1.34
+f2def001cf35baf11e76f901f23fe73c56989ae7d53e648d172dcd73826cfed1
+• Schreibt nur der Stift, wählst du Bilder mit einem Fingertipp aus und kannst sie verschieben, vergrößern und drehen
