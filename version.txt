@@ -1,5 +1,4 @@
-32
-1.31
-1532e166d63448f8250f62ea50b5638ff8931dce3eb0ad181d3b020cc598067d
-• Notizbücher sortieren: nach Änderung, Erstelldatum, Name oder Einbandfarbe
-• Dieselbe Sortierung noch einmal antippen dreht die Reihenfolge um
+33
+1.32
+fdfc8bf16ced6e1432ca45c080f01366a13d8e16e6a63f1b833b25ceeb927895
+• Neues Notizbuch: Eine Vorschau zeigt Farbe, Name und Papier, und beim Anlegen klappt es auf
