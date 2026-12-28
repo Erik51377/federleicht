@@ -1,4 +1,5 @@
-36
-1.35
-18f9ea05ecf5d013fb367cd0e94194e6b2df7c59be2465431616f1b28af628f4
-• Gelöschte Notizbücher verwehen in kleinen Papierstücken, die anderen rücken nach
+37
+1.36
+7299ec46a3a5c6f9f062dec1663bab325fcdc12b073060d769f6559084bc7b7a
+• Notizbücher wachsen beim Öffnen aus ihrer Kachel und schrumpfen beim Schließen wieder hinein
+• Ordner lassen ihren Inhalt herausfächern und ziehen ihn beim Verlassen wieder ein
