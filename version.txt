@@ -1,4 +1,4 @@
-38
-1.37
-33779d9f58b345c31bf114112d3324be896b8e95bf2e33a9ba5fb326b12051eb
-• Die Seitenübersicht klappt jetzt direkt unter ihrem Symbol auf, dein Blatt bleibt dahinter sichtbar
+39
+1.38
+6da10210233df816b5e86f0f6b9dbfef9b421f59ee1b067cabe53d56e5cd94e4
+• In der Seitenübersicht stehen die Seiten jetzt untereinander
