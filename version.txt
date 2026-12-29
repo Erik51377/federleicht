@@ -1,5 +1,4 @@
-37
-1.36
-7299ec46a3a5c6f9f062dec1663bab325fcdc12b073060d769f6559084bc7b7a
-• Notizbücher wachsen beim Öffnen aus ihrer Kachel und schrumpfen beim Schließen wieder hinein
-• Ordner lassen ihren Inhalt herausfächern und ziehen ihn beim Verlassen wieder ein
+38
+1.37
+33779d9f58b345c31bf114112d3324be896b8e95bf2e33a9ba5fb326b12051eb
+• Die Seitenübersicht klappt jetzt direkt unter ihrem Symbol auf, dein Blatt bleibt dahinter sichtbar
