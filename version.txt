@@ -1,4 +1,4 @@
-39
-1.38
-6da10210233df816b5e86f0f6b9dbfef9b421f59ee1b067cabe53d56e5cd94e4
-• In der Seitenübersicht stehen die Seiten jetzt untereinander
+40
+1.39
+f9f60189d1232bbe7d2e9170f8f76133d194e5e4d81cd6046de58418c6bb4e76
+• In der Seitenübersicht erkennst du die aktuelle Seite jetzt an einem blauen Rahmen und der blauen Seitenzahl
