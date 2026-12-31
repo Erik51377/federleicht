@@ -1,4 +1,5 @@
-40
-1.39
-f9f60189d1232bbe7d2e9170f8f76133d194e5e4d81cd6046de58418c6bb4e76
-• In der Seitenübersicht erkennst du die aktuelle Seite jetzt an einem blauen Rahmen und der blauen Seitenzahl
+41
+1.40
+25abfa09f45cb573dc5994289f9d968e87177d65e763a010ada0bed134ab64a5
+• Schreiben ist genauer: Die Stiftspitze zittert weniger, und die Glättung hinkt nicht mehr hinterher
+• Tasten am Stift kannst du selbst belegen: über die drei Punkte, „Stifttasten belegen“
