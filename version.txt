@@ -1,4 +1,5 @@
-43
-1.42
-d7970455e943363a563c457628ec34a274b64db9af68f0b03cd6109124a773ca
-• Stifttasten: „Stift und Radierer wechseln“ beginnt immer beim Stift
+44
+1.43
+476188acfc58432de073a280c7012c0ec45856dee4eec471595c2f2bc699fa06
+• Der Strich bleibt näher an der Stiftspitze, vor allem bei langsamem Schreiben
+• Neuer Schalter in den Stift-Einstellungen: „Strich direkt ausgeben“
