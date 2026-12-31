@@ -1,5 +1,5 @@
-41
-1.40
-25abfa09f45cb573dc5994289f9d968e87177d65e763a010ada0bed134ab64a5
-• Schreiben ist genauer: Die Stiftspitze zittert weniger, und die Glättung hinkt nicht mehr hinterher
-• Tasten am Stift kannst du selbst belegen: über die drei Punkte, „Stifttasten belegen“
+42
+1.41
+3265daa2b67aa297afecdede89e385cae4ccf41948ba0d8bc5a3b36fdd1ca975
+• Stifttasten: Taste 1 und 2 sitzen jetzt richtig herum
+• Stifttasten: Zweimal drücken lässt sich extra belegen, und Werkzeuge gibt es auch nur für den nächsten Strich
