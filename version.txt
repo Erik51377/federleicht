@@ -1,5 +1,5 @@
-45
-1.44
-1f295b056d34d77a1d83c6b7857b0e5a22fa24d5002c2571da53a32c8728af95
-• Schnelles Schreiben: Stifteingabe wartet nicht mehr auf das Bild, die Strichspitze folgt dem Bogen
-• Vom System abgebrochene Striche bleiben stehen
+46
+1.45
+71933b3e7f9b92a1ba126be7b3e6e39a7551323a44afcfd8361b8b4dba79ae3b
+• Der Strich wird direkt in das gerade angezeigte Bild gezeichnet (ab Android 14) und hängt weniger hinter dem Stift
+• Neuer Regler: Linie näher an die Stiftspitze
