@@ -1,5 +1,5 @@
-46
-1.45
-71933b3e7f9b92a1ba126be7b3e6e39a7551323a44afcfd8361b8b4dba79ae3b
-• Der Strich wird direkt in das gerade angezeigte Bild gezeichnet (ab Android 14) und hängt weniger hinter dem Stift
-• Neuer Regler: Linie näher an die Stiftspitze
+47
+1.46
+e6444fa94d04576063495568b0694d33f9f25123c2225fe13be07af779076044
+• Schnelle Striche flackern nicht mehr: Die Linie wird beim Zeichnen nie mehr kurz gelöscht
+• Die Strichspitze bleibt auf geraden Strecken ruhiger
